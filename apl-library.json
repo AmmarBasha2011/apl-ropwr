@@ -1,20 +1,20 @@
 {
-  "name": "ropwr",
-  "package": "ropwr",
-  "version": "1.0.0",
-  "title": "مكتبة ropwr — مكتبة ropwr للغة APL للغة APL",
-  "description": "مكتبة ropwr للغة APL. كلمات عربية للغة APL تلف حزمة ropwr.",
-  "entry": "ropwr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ropwr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ropwr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ropwr"
+ "name": "ropwr",
+ "package": "ropwr",
+ "version": "1.0.0",
+ "title": "مكتبة ropwr للغة APL",
+ "description": "مكتبة ropwr للغة APL. كلمات عربية للغة APL تلف حزمة ropwr.",
+ "entry": "ropwr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ropwr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ropwr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ropwr"
 }
