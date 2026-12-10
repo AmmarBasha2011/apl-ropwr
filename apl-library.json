@@ -3,7 +3,7 @@
  "package": "ropwr",
  "version": "1.0.0",
  "title": "مكتبة ropwr للغة APL",
- "description": "مكتبة ropwr للغة APL. كلمات عربية للغة APL تلف حزمة ropwr.",
+ "description": "انحدار متعدّد القطع مقاوم للشواذ بأسماء عربية: التحسين والتنبؤ.",
  "entry": "ropwr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
